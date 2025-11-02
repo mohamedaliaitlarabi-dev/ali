@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>✨ É𝓉𝑜𝒾𝓁𝑒 𝑅𝑜𝓎𝒶𝓁𝑒 🇲🇦</title>
+  <style>
+    body {
+      font-family: "Tajawal", sans-serif;
+      background: url('https://i.ibb.co/8LKSfn6z/zelij.jpg') no-repeat center center fixed;
+      background-size: cover;
+      backdrop-filter: brightness(0.5);
+      text-align: center;
+      padding: 40px;
+      color: white;
+      direction: rtl;
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 30px;
+      border-radius: 12px;
+      display: inline-block;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+      font-size: 2em;
+      color: #f5d142;
+      margin-bottom: 10px;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    }
+
+    p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+    }
+
+    .whatsapp {
+      background-color: #f5d142;
+      color: black;
+      padding: 15px 30px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.2em;
+      transition: all 0.3s ease;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    }
+
+    .whatsapp:hover {
+      background-color: #ffd700;
+      color: #000;
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    }
+
+    .price {
+      font-size: 1.1em;
+      margin-top: 15px;
+    }
+
+    .translate {
+      font-size: 0.9em;
+      color: #ccc;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <h1>✨ É𝓉𝑜𝒾𝓁𝑒 𝑅𝑜𝓎𝒶𝓁𝑒 🇲🇦</h1>
+    <p>سلهام مغربي فاخر مطروز بجودة عالية، متاح بجميع المقاسات مع التوصيل لجميع المدن.</p>
+    <p class="translate">(Selham marocain de luxe, brodé avec une finition haut de gamme, disponible en toutes tailles avec livraison partout.)</p>
+    <p class="price">🖤 الكبار: 499 MAD | الصغار: 249 MAD</p>
+    <a class="whatsapp" href="https://wa.me/212713834441" target="_blank">💬 اطلب الآن عبر واتساب</a>
+  </div>
+</body>
+</html>
